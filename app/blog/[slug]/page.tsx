@@ -55,7 +55,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     : `${SITE.url}${IMAGES.clinic}`;
 
   return {
-    title: post.title,
+    // Blog titles are already keyword-led; skip the site-name suffix so Google shows the whole title.
+    title: { absolute: post.title },
     description: post.description,
     authors: [{ name: post.author }],
     alternates: {
