@@ -45,6 +45,7 @@ export function HomeHero() {
             className="mt-7 hidden flex-wrap gap-3 md:flex"
           >
             <CTAButton href="/new-patient-offer" label="Book your $49 first visit" variant="white" size="lg" showArrow campaign="homepage" treatment={6} />
+            <CTAButton href="/book" label="Existing patients" variant="outlineWhite" size="lg" showArrow campaign="homepage" content="existing-patient" />
           </motion.div>
         </div>
       </div>
